@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XFitness Xambioá</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#000;
+    color:white;
+}
+
+header{
+    background:black;
+    padding:15px;
+    text-align:center;
+    border-bottom:3px solid #FFD700;
+}
+
+header h1{
+    color:#FFD700;
+    margin:0;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1550345332-09e3ac987658") center/cover;
+}
+
+.hero h2{
+    font-size:32px;
+    color:#FFD700;
+}
+
+.btn{
+    background:#FFD700;
+    color:black;
+    padding:15px 25px;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+    margin-top:20px;
+}
+
+section{
+    padding:50px 20px;
+    text-align:center;
+}
+
+h2{
+    color:#FFD700;
+}
+
+.planos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:#111;
+    padding:20px;
+    border-radius:10px;
+    width:250px;
+    border:2px solid #FFD700;
+}
+
+.horarios{
+    background:#111;
+    border-radius:10px;
+    padding:20px;
+    max-width:500px;
+    margin:auto;
+}
+
+.feedback{
+    background:#111;
+    margin:10px auto;
+    padding:15px;
+    border-radius:10px;
+    max-width:500px;
+}
+
+input, select{
+    width:80%;
+    padding:10px;
+    margin:10px;
+    border-radius:5px;
+    border:none;
+}
+
+footer{
+    background:black;
+    padding:20px;
+    text-align:center;
+    border-top:3px solid #FFD700;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>XFitness Xambioá</h1>
+</header>
+
+<div class="hero">
+<h2>Seu limite é apenas o começo. Transforme seu corpo e sua mente na XFitness Xambioá!</h2>
+<button class="btn">Faça sua matrícula agora</button>
+</div>
+
+<section>
+<h2>Sobre a Academia</h2>
+<p>
+A XFitness Xambioá oferece equipamentos modernos, ambiente motivador
+e acompanhamento profissional para você alcançar seus objetivos com segurança.
+</p>
+</section>
+
+<section>
+<h2>Planos e Valores</h2>
+
+<div class="planos">
+
+<div class="card">
+<h3>Mensal</h3>
+<p>R$ 79,90</p>
+<button class="btn">Matricular-se</button>
+</div>
+
+<div class="card">
+<h3>Trimestral</h3>
+<p>R$ 199,90</p>
+<button class="btn">Matricular-se</button>
+</div>
+
+<div class="card">
+<h3>Anual</h3>
+<p>R$ 699,90</p>
+<button class="btn">Matricular-se</button>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Horários de Funcionamento</h2>
+
+<div class="horarios">
+<p><b>Segunda a Sexta:</b> 05h às 21h</p>
+<p><b>Exclusivo para Mulheres:</b> 12h às 14h</p>
+<p><b>Sábado:</b> 08h às 11h</p>
+<p><b>Domingo:</b> Fechado</p>
+</div>
+</section>
+
+<section>
+<h2>Feedbacks dos Alunos</h2>
+
+<div class="feedback">
+⭐⭐⭐⭐⭐<br>
+"Melhor academia da cidade! Ambiente top."
+</div>
+
+<div class="feedback">
+⭐⭐⭐⭐⭐<br>
+"Professores muito atenciosos e equipamentos novos!"
+</div>
+
+</section>
+
+<section>
+<h2>Faça sua Matrícula</h2>
+
+<form>
+<input type="text" placeholder="Nome"><br>
+<input type="tel" placeholder="Telefone"><br>
+<input type="email" placeholder="Email"><br>
+
+<select>
+<option>Plano Mensal</option>
+<option>Plano Trimestral</option>
+<option>Plano Anual</option>
+</select><br>
+
+<button class="btn">Quero começar agora</button>
+</form>
+</section>
+
+<section>
+<h2>Localização</h2>
+<p>R. Pres. Juscelino Kubitscheck, Xambioá - TO, 77880-000</p>
+
+<iframe
+width="90%"
+height="300"
+style="border:0"
+loading="lazy"
+allowfullscreen
+src="https://www.google.com/maps?q=Xambioá+TO&output=embed">
+</iframe>
+
+</section>
+
+<footer>
+<p>© 2026 XFitness Xambioá - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
